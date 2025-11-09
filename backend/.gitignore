@@ -1,0 +1,28 @@
+```
+
+---
+
+## Step 16: Backend .gitignore
+
+**File: `backend/.gitignore`**
+```
+node_modules/
+package-lock.json
+.env
+.env.local
+output/
+temp/
+logs/
+service-account-key.json
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*.mp4
+*.mp3
+*.avi
+*.mov
+*.jpg
+*.png
